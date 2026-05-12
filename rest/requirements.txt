@@ -1,0 +1,11 @@
+# Standalone deps for the REST wrapper, in case someone wants to install
+# without the parent package's [fastapi] extra.
+#
+# Preferred: `pip install -e .[fastapi]` from the repository root, which
+# pulls these in alongside the rest of sophis-py.
+
+fastapi>=0.110.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.5.0
+grpcio>=1.60.0
+protobuf>=4.25.0
